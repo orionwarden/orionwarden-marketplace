@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "orionwarden-marketplace",
+  "description": "任务交付护栏插件目录：9 板机器门禁 + 统一证据引擎（倒逼大模型把任务作对）",
+  "owner": {
+    "name": "Roger"
+  },
+  "plugins": [
+    {
+      "name": "orionwarden",
+      "description": "任务交付护栏：9 板机器门禁 + 统一证据引擎 + 中文需求对标语法（/orion 一条入口，倒逼大模型把任务作对）",
+      "author": {
+        "name": "Roger"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/orionwarden/orionwarden.git"
+      },
+      "homepage": "https://github.com/orionwarden/orionwarden"
+    }
+  ]
+}
